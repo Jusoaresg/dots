@@ -1,0 +1,13 @@
+[window]
+opacity = 0.8
+padding = { x = 5, y = 5 }
+blur = true
+
+[font]
+size = 10
+normal = { family = "CaskaydiaCoveNerdFont", style="semibold" }
+
+[colors]
+cursor = { cursor = "#ff5f6d"}
+# cursor = { cursor = "#fc498a"}
+# cursor = { cursor = "#fb2942"}

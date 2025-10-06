@@ -1,0 +1,73 @@
+[global]
+    monitor = 0
+    follow = none
+
+    ### Geometry ###
+    width = 320
+    height = (0, 200)
+    origin = top-right
+    offset = (15, 60)
+    scale = 0
+    notification_limit = 15
+
+    ### Visual ###
+    transparency = 10
+    corner_radius = 12
+    frame_width = 2
+    frame_color = "#ff2a2a"
+    separator_height = 2
+    separator_color = frame
+    gap_size = 5
+
+    ### Text ###
+    font = JetBrains Mono Bold 9
+    line_height = 0
+    markup = full
+    format = "<b>%s</b>\n%b"
+    alignment = left
+    vertical_alignment = center
+    ellipsize = middle
+    show_indicators = yes
+
+    ### Icons ###
+    icon_position = left
+    min_icon_size = 32
+    max_icon_size = 96
+    enable_recursive_icon_lookup = true
+    icon_theme = Adwaita
+
+    ### Progress Bar ###
+    progress_bar = true
+    progress_bar_height = 8
+    progress_bar_frame_width = 1
+    progress_bar_min_width = 150
+    progress_bar_max_width = 320
+    progress_bar_corner_radius = 6
+    progress_bar_corners = all
+
+    ### Mouse ###
+    mouse_left_click = close_current
+    mouse_middle_click = do_action, close_current
+    mouse_right_click = close_all
+
+
+[urgency_low]
+    background = "#1a1a1a"
+    foreground = "#888888"
+    frame_color = "#ff2a2a"
+    timeout = 8
+    default_icon = dialog-information
+
+[urgency_normal]
+    background = "#2a0000"
+    foreground = "#ffefef"
+    frame_color = "#ff2a2a"
+    timeout = 10
+    default_icon = dialog-information
+
+[urgency_critical]
+    background = "#900000"
+    foreground = "#ffffff"
+    frame_color = "#ff2a2a"
+    timeout = 0
+    default_icon = dialog-warning
